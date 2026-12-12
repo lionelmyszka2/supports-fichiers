@@ -105,6 +105,7 @@ Cliquez sur l'adresse : la présentation s'ouvre dans le navigateur. Bouton plei
 | Jev, l'IA qui décide | https://lionelmyszka2.github.io/supports-fichiers/films/jev-l-ia-qui-decide.html | JEV : une IA qui décide au lieu de rédiger |
 | Gemini Notebook, mode d'emploi | https://lionelmyszka2.github.io/supports-fichiers/films/gemini-notebook-mode-d-emploi.html | Constituer un dossier dans Gemini Notebook |
 | Énergie et numérique | https://lionelmyszka2.github.io/supports-fichiers/films/energie-et-numerique.html | L'empreinte environnementale de l'IA |
+| Énergie et numérique (décembre 2026), comparaison France et États-Unis | https://lionelmyszka2.github.io/supports-fichiers/films/energie-ia-france-usa.html | L'empreinte environnementale de l'IA |
 
 ## Outils à ouvrir dans le navigateur
 
